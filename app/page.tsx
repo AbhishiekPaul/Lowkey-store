@@ -101,28 +101,54 @@ export default function Home() {
 </ScrollPanSection>
 
 <footer className="siteFooter">
-  <div className="wrap footerGrid">
-    <div className="footerBrand">
-      <Image className="footerImg" src="/download.jpg" alt="Lowkey" width={190} height={70} />
-      <p>Quiet style, made to be worn every day. Simple pieces, honest prices.</p>
+  <div className="wrap">
+    <div className="perks">
+      <div className="perk"><span>🚚</span><div><b>Fast delivery</b><small>Across India</small></div></div>
+      <div className="perk"><span>🔄</span><div><b>Easy returns</b><small>7-day hassle-free</small></div></div>
+      <div className="perk"><span>🔒</span><div><b>Secure checkout</b><small>Safe and encrypted</small></div></div>
+      <div className="perk"><span>💬</span><div><b>Friendly support</b><small>We reply fast</small></div></div>
     </div>
 
-    <nav className="footerCol" aria-label="Shop">
-      <h4>Shop</h4>
-      <a href="/">All products</a>
-      <a href="/cart">Cart</a>
-    </nav>
+    <div className="footerGrid">
+      <div className="footerBrand">
+        <div className="footerLogo">Lowkey<span>.</span></div>
+        <p>Quiet style, made to be worn every day. Simple pieces, honest prices. ✨</p>
+        <div className="socials">
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="WhatsApp">💬</a>
+          <a href="#" aria-label="YouTube">▶️</a>
+          <a href="#" aria-label="Email">✉️</a>
+        </div>
+      </div>
 
-    <nav className="footerCol" aria-label="Help">
-      <h4>Help</h4>
-      <a href="#">Shipping</a>
-      <a href="#">Returns</a>
-      <a href="#">Contact</a>
-    </nav>
+      <nav className="footerCol" aria-label="Shop">
+        <h4>🛍️ Shop</h4>
+        <a href="/">All products</a>
+        <a href="/cart">Your cart</a>
+        <a href="#">New arrivals</a>
+      </nav>
+
+      <nav className="footerCol" aria-label="Help">
+        <h4>🤝 Help</h4>
+        <a href="#">Shipping info</a>
+        <a href="#">Returns</a>
+        <a href="#">Contact us</a>
+      </nav>
+
+      <div className="footerCol">
+        <h4>📍 Visit us</h4>
+        <span>Hyderabad, Telangana</span>
+        <span>hello@lowkey.store</span>
+        <span>Mon–Sat, 10am–7pm</span>
+      </div>
+    </div>
   </div>
 
   <div className="footerBottom">
-    <div className="wrap">© 2026 Lowkey. Demo store, no real payments.</div>
+    <div className="wrap">
+      <span>© 2026 Lowkey. All rights reserved.</span>
+      <span>Demo store, no real payments 💳</span>
+    </div>
   </div>
 </footer>
 

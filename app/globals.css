@@ -502,3 +502,52 @@ footer {
     grid-column: 1 / -1;
   }
 }
+
+.siteFooter {
+  margin-top: 72px;
+  background: linear-gradient(180deg, rgba(0,0,0,0.28), rgba(0,0,0,0.55));
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-top: 1px solid rgba(255,255,255,0.12);
+  color: rgba(255,255,255,0.78);
+  font-size: 14px;
+}
+.perks {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+  padding: 32px 0; border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.perk {
+  display: flex; align-items: center; gap: 12px;
+  background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px; padding: 14px 16px;
+}
+.perk span { font-size: 26px; }
+.perk b { display: block; color: #fff; font-weight: 600; }
+.perk small { opacity: 0.7; }
+.footerGrid {
+  display: grid; grid-template-columns: 1.6fr 1fr 1fr 1.2fr; gap: 40px; padding: 44px 0 36px;
+}
+.footerLogo { font-size: 28px; font-weight: 700; color: #fff; letter-spacing: -0.02em; }
+.footerLogo span { color: #ff6b6b; }
+.footerBrand p { margin: 12px 0 18px; max-width: 300px; line-height: 1.7; }
+.socials { display: flex; gap: 10px; }
+.socials a {
+  width: 40px; height: 40px; display: grid; place-items: center; font-size: 18px;
+  border-radius: 50%; background: rgba(255,255,255,0.08); text-decoration: none;
+  transition: transform .2s, background .2s;
+}
+.socials a:hover { transform: translateY(-3px); background: rgba(255,255,255,0.18); }
+.footerCol { display: flex; flex-direction: column; gap: 11px; }
+.footerCol h4 { color: #fff; font-weight: 600; font-size: 15px; margin-bottom: 4px; }
+.footerCol a { color: inherit; text-decoration: none; transition: color .2s, transform .2s; }
+.footerCol a:hover { color: #fff; transform: translateX(3px); }
+.footerBottom { background: rgba(0,0,0,0.35); padding: 16px 0; font-size: 13px; }
+.footerBottom .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+@media (max-width: 900px) {
+  .perks { grid-template-columns: 1fr 1fr; }
+  .footerGrid { grid-template-columns: 1fr 1fr; }
+  .footerBrand { grid-column: 1 / -1; }
+}
+@media (max-width: 480px) {
+  .perks { grid-template-columns: 1fr; }
+}
