@@ -100,11 +100,31 @@ export default function Home() {
   </h6>
 </ScrollPanSection>
 
-      <footer>
-        <div className="wrap">
-        <Image className="footerImg" src="/download.jpg" alt="Lowkey" width={190} height={70} />
-       <div className="footerText"> © 2026 Lowkey. Demo store, no real payments.</div> </div>
-       </footer>
+<footer className="siteFooter">
+  <div className="wrap footerGrid">
+    <div className="footerBrand">
+      <Image className="footerImg" src="/download.jpg" alt="Lowkey" width={190} height={70} />
+      <p>Quiet style, made to be worn every day. Simple pieces, honest prices.</p>
+    </div>
+
+    <nav className="footerCol" aria-label="Shop">
+      <h4>Shop</h4>
+      <a href="/">All products</a>
+      <a href="/cart">Cart</a>
+    </nav>
+
+    <nav className="footerCol" aria-label="Help">
+      <h4>Help</h4>
+      <a href="#">Shipping</a>
+      <a href="#">Returns</a>
+      <a href="#">Contact</a>
+    </nav>
+  </div>
+
+  <div className="footerBottom">
+    <div className="wrap">© 2026 Lowkey. Demo store, no real payments.</div>
+  </div>
+</footer>
 
       {open && (
         <>
