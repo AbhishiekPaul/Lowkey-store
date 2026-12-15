@@ -391,15 +391,14 @@ footer {
 @import "tailwindcss";
 
 .scroll-pan-section {
-  width: 80%;
-  height: 400px;
-  margin: 10px auto;
-  padding: 25px;
-  position: relative;
-  overflow: hidden;
-
-  border-radius: 20px;
-  background: #111;
+     width: 70%;
+    height: 50vh;
+    margin: 10px auto;
+    padding: 25px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #111;
 }
 
 .scroll-pan-image {
@@ -504,7 +503,7 @@ footer {
 }
 
 .siteFooter {
-  margin-top: 72px;
+  margin-top: 25px;
   background: linear-gradient(180deg, rgba(0,0,0,0.28), rgba(0,0,0,0.55));
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
